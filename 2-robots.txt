@@ -1,0 +1,7 @@
+# robots.txt - amrmahdey3-dotcom.github.io
+# Everything here is public. One sitemap lists every page on the domain.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://amrmahdey3-dotcom.github.io/sitemap.xml
